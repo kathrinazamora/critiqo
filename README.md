@@ -77,7 +77,7 @@ Critiqo/
 The site is static, so it runs directly in the browser.
 
 ```bash
-git clone https://github.com/yeldsg/critiqo.git
+git clone https://github.com/kathdzamora/critiqo.git
 cd critiqo
 ```
 
@@ -94,4 +94,4 @@ Videos are embedded from their official YouTube channels. All titles, posters, a
 ## Author
 
 **Kathrina Marhiel Zamora** · BS Information Technology, Pampanga State University
-GitHub: [@yeldsg](https://github.com/yeldsg) · Portfolio: [yeldsg-portfolio.vercel.app](https://yeldsg-portfolio.vercel.app) · LinkedIn: [linkedin.com/in/yeldsg](https://www.linkedin.com/in/yeldsg)
+GitHub: [@kathdzamora](https://github.com/kathdzamora) · Portfolio: [yeldsg-portfolio.vercel.app](https://yeldsg-portfolio.vercel.app) · LinkedIn: [linkedin.com/in/kathdzamora](https://www.linkedin.com/in/kathdzamora)
