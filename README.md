@@ -37,9 +37,9 @@ Critiqo brings reviews for different kinds of entertainment into one place. Each
 
 I worked on this team project as the **Front-End Developer** and led the team as **Project Manager**.
 
-- Built a responsive multi-page review site for movies, games, TV shows, and music.
-- Designed layouts with Bootstrap's grid and components, ensuring the site works smoothly on mobile and desktop.
-- Embedded trailers and media, and organized content into ratings, reviews, and trending lists.
+- Built a **responsive multi-page website** with ratings, reviews and trending lists.
+- Designed **layouts with Bootstrap's grid and components**, so the site works smoothly on mobile and desktop.
+- Embedded **trailers and media**, giving visitors a richer browsing experience.
 
 ## Tech Stack
 
@@ -77,7 +77,7 @@ Critiqo/
 The site is static, so it runs directly in the browser.
 
 ```bash
-git clone https://github.com/kathdzamora/critiqo.git
+git clone https://github.com/kathrinazamora/critiqo.git
 cd critiqo
 ```
 
@@ -94,4 +94,4 @@ Videos are embedded from their official YouTube channels. All titles, posters, a
 ## Author
 
 **Kathrina Marhiel Zamora** · BS Information Technology, Pampanga State University
-GitHub: [@kathdzamora](https://github.com/kathdzamora) · Portfolio: [yeldsg-portfolio.vercel.app](https://yeldsg-portfolio.vercel.app) · LinkedIn: [linkedin.com/in/kathdzamora](https://www.linkedin.com/in/kathdzamora)
+GitHub: [@kathrinazamora](https://github.com/kathrinazamora) · Portfolio: [yeldsg-portfolio.vercel.app](https://yeldsg-portfolio.vercel.app) · LinkedIn: [linkedin.com/in/kathrinazamora](https://www.linkedin.com/in/kathrinazamora)
